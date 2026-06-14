@@ -1,0 +1,104 @@
+/*
+ * Created on: July 18 2023
+ * Author: Stanley Lin
+ * 
+ */
+ 
+ /*
+  * color plate
+  * blue from darkest to brightest
+  * 0A5C97 (Used for dark blue text),
+  * 00BDFE,
+  * 00CBFE,
+  * 5ADEFF,
+  * 84E4F7,
+  * D8F2FF (Used for buttons and tables)
+  * 
+  * white: e8e5e1
+  * 
+  * black: 000203 
+  */
+ 
+ .login-bg{
+ 	-fx-background-color:linear-gradient(to bottom right, #D8F2FF, #5ADEFF);
+ }
+ 
+ 
+ .login-card{
+ 	-fx-background-color:#e8e5e1;
+ }
+ 
+ .textfield-design{
+ 	-fx-background-radius:15px;
+  	-fx-text-inner-color:#000203;
+ }
+ 
+ .button-design{
+ 	-fx-background-color:#D8F2FF;
+  	-fx-background-radius:15px;
+  	-fx-cursor:hand;
+ }
+ 
+ .button-design:hover{
+ 	 -fx-background-color:#84E4F7;
+ }
+ 
+ .label-calculation {
+    -fx-font-size: 18.0; /* Set the font size to 18 */
+    -fx-text-fill: #00BDFE; /* Set the text color to blue */
+    -fx-font-weight: bold; /* Set the font weight to bold */
+	-fx-padding: 0 2; /* Increase the padding to fit the words */
+}
+
+.label-calculation:hover {
+    -fx-background-color: #84E4F7; /* Change the background color on hover */
+	-fx-background-radius: 5; /* Set the corner radius when hovering */
+    -fx-padding: 0 2; /* Increase the padding on hover to fit the words */
+}
+ 
+.label-pastdata {
+    -fx-font-size: 12.0; /* Set the font size to 18 */
+    -fx-text-fill: #0A5C97; /* Set the text color to black */
+    -fx-font-weight: bold; /* Set the font weight to bold */
+}
+
+ /*/.combo-box{
+    -fx-background-color: #e8e5e1;
+    -fx-background-radius: 15px;
+    -fx-text-inner-color: #000203;
+    -fx-text-fill: #000203;
+}*/
+
+/* Customize the ComboBox arrow button */
+.combo-box .arrow-button {
+    -fx-background-color: #D8F2FF;
+    -fx-background-radius: 15px;
+}
+
+/* Customize the ComboBox popup menu */
+.combo-box-popup .list-view {
+    -fx-background-color: #e8e5e1;
+    -fx-background-radius: 15px;
+}
+
+/* Customize the ComboBox text area */
+.combo-box .text-field {
+    -fx-background-radius: 15px;
+    -fx-text-inner-color: #000203;
+}
+
+/* Customize the ComboBox prompt text color (optional) */
+.combo-box .prompt-text {
+    -fx-text-fill: #000203;
+}
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 

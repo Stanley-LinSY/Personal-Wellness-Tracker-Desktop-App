@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="500.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/20.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="application.HECforTheDayController">
+   <children>
+      <ImageView fitHeight="544.0" fitWidth="800.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../background/4.%20User's%20personal%20health%20attributes%20Page.png" />
+         </image>
+      </ImageView>
+      <Label layoutX="200.0" layoutY="40.0" text="Did you achieve it today?">
+         <font>
+            <Font size="36.0" />
+         </font>
+      </Label>
+      <Label layoutX="325.0" layoutY="93.0" text="Enter the following">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <Label layoutX="300.0" layoutY="181.0" text="Calories intake">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <Label layoutX="300.0" layoutY="252.0" text="Exercise duration">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <TextField fx:id="calories_daily_input" layoutX="300.0" layoutY="208.0" prefWidth="200.0" styleClass="textfield-design" stylesheets="@design.css">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </TextField>
+      <TextField fx:id="exercise_daily_input" layoutX="300.0" layoutY="279.0" prefWidth="200.0" styleClass="textfield-design" stylesheets="@design.css">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </TextField>
+      <Button fx:id="daily_HEC_enter_btn" layoutX="336.0" layoutY="424.0" mnemonicParsing="false" onAction="#goShortComingNoticePage" prefHeight="39.0" prefWidth="129.0" styleClass="button-design" stylesheets="@design.css" text="Enter">
+         <font>
+            <Font name="Arial" size="18.0" />
+         </font>
+      </Button>
+      <Label layoutX="300.0" layoutY="323.0" text="Hours of sleep">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <TextField fx:id="sleep_daily_input" layoutX="300.0" layoutY="350.0" prefWidth="200.0" styleClass="textfield-design" stylesheets="@design.css">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </TextField>
+   </children>
+</AnchorPane>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="500.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/20.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="application.PastWeekRecordController">
+   <children>
+      <ImageView fitHeight="544.0" fitWidth="800.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../background/9.%20Past%20week%20health%20record%20Page.png" />
+         </image>
+      </ImageView>
+      <Label layoutX="208.0" layoutY="40.0" text="Past week progress data">
+         <font>
+            <Font size="36.0" />
+         </font>
+      </Label>
+      <Button fx:id="past_week_tmr_btn" layoutX="327.0" layoutY="476.0" mnemonicParsing="false" onAction="#goCloseProgramButton" prefHeight="39.0" prefWidth="147.0" styleClass="button-design" stylesheets="@design.css" text="Come back tmr">
+         <font>
+            <Font name="Arial" size="18.0" />
+         </font>
+      </Button>
+      <Label fx:id="caloriesLabel1" layoutX="387.0" layoutY="105.0" styleClass="label-pastdata" stylesheets="@design.css" />
+      <Label fx:id="caloriesLabel2" layoutX="387.0" layoutY="159.0" styleClass="label-pastdata" stylesheets="@design.css" />
+      <Label fx:id="caloriesLabel3" layoutX="387.0" layoutY="208.0" styleClass="label-pastdata" stylesheets="@design.css" />
+      <Label fx:id="caloriesLabel4" layoutX="387.0" layoutY="261.0" styleClass="label-pastdata" stylesheets="@design.css" />
+      <Label fx:id="caloriesLabel5" layoutX="387.0" layoutY="314.0" styleClass="label-pastdata" stylesheets="@design.css" />
+      <Label fx:id="caloriesLabel6" layoutX="387.0" layoutY="368.0" styleClass="label-pastdata" stylesheets="@design.css" />
+      <Label fx:id="caloriesLabel7" layoutX="387.0" layoutY="417.0" styleClass="label-pastdata" stylesheets="@design.css" />
+      <Label fx:id="sleepLabel1" layoutX="593.0" layoutY="105.0" styleClass="label-pastdata" stylesheets="@design.css" />
+      <Label fx:id="sleepLabel2" layoutX="593.0" layoutY="159.0" styleClass="label-pastdata" stylesheets="@design.css" />
+      <Label fx:id="sleepLabel3" layoutX="593.0" layoutY="208.0" styleClass="label-pastdata" stylesheets="@design.css" />
+      <Label fx:id="sleepLabel4" layoutX="593.0" layoutY="261.0" styleClass="label-pastdata" stylesheets="@design.css" />
+      <Label fx:id="sleepLabel5" layoutX="593.0" layoutY="314.0" styleClass="label-pastdata" stylesheets="@design.css" />
+      <Label fx:id="sleepLabel6" layoutX="593.0" layoutY="368.0" styleClass="label-pastdata" stylesheets="@design.css" />
+      <Label fx:id="sleepLabel7" layoutX="593.0" layoutY="417.0" styleClass="label-pastdata" stylesheets="@design.css" />
+      <Label fx:id="exerciseLabel1" layoutX="400.0" layoutY="126.0" styleClass="label-pastdata" stylesheets="@design.css" />
+      <Label fx:id="exerciseLabel2" layoutX="400.0" layoutY="180.0" styleClass="label-pastdata" stylesheets="@design.css" />
+      <Label fx:id="exerciseLabel3" layoutX="400.0" layoutY="229.0" styleClass="label-pastdata" stylesheets="@design.css" />
+      <Label fx:id="exerciseLabel4" layoutX="400.0" layoutY="282.0" styleClass="label-pastdata" stylesheets="@design.css" />
+      <Label fx:id="exerciseLabel5" layoutX="400.0" layoutY="335.0" styleClass="label-pastdata" stylesheets="@design.css" />
+      <Label fx:id="exerciseLabel6" layoutX="400.0" layoutY="389.0" styleClass="label-pastdata" stylesheets="@design.css" />
+      <Label fx:id="exerciseLabel7" layoutX="400.0" layoutY="438.0" styleClass="label-pastdata" stylesheets="@design.css" />
+   </children>
+</AnchorPane>

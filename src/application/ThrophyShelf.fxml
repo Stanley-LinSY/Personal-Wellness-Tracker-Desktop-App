@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="500.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/20.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="application.ThrophyShelfController">
+   <children>
+      <ImageView fitHeight="544.0" fitWidth="800.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../background/10.%20Trophy%20shelf%20Page.png" />
+         </image>
+      </ImageView>
+      <Button fx:id="throphy_shelf_tmr_btn" layoutX="327.0" layoutY="424.0" mnemonicParsing="false" onAction="#goCloseProgramButton" prefHeight="39.0" prefWidth="147.0" styleClass="button-design" stylesheets="@design.css" text="Come back tmr">
+         <font>
+            <Font name="Arial" size="18.0" />
+         </font>
+      </Button>
+      <Button fx:id="past_data_btn" layoutX="327.0" layoutY="478.0" mnemonicParsing="false" onAction="#goPastWeekRecordPage" prefHeight="39.0" prefWidth="147.0" styleClass="button-design" stylesheets="@design.css" text="Past data">
+         <font>
+            <Font name="Arial" size="18.0" />
+         </font>
+      </Button>
+      <ImageView fx:id="badge1" fitHeight="54.0" fitWidth="54.0" layoutX="289.0" layoutY="147.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../flaticon/medal.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="badge2" fitHeight="54.0" fitWidth="54.0" layoutX="345.0" layoutY="147.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../flaticon/medal.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="badge3" fitHeight="54.0" fitWidth="54.0" layoutX="401.0" layoutY="147.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../flaticon/medal.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="badge4" fitHeight="54.0" fitWidth="54.0" layoutX="457.0" layoutY="147.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../flaticon/medal.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="badge5" fitHeight="54.0" fitWidth="54.0" layoutX="289.0" layoutY="231.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../flaticon/medal.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="badge6" fitHeight="54.0" fitWidth="54.0" layoutX="345.0" layoutY="231.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../flaticon/medal.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="badge7" fitHeight="54.0" fitWidth="54.0" layoutX="401.0" layoutY="231.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../flaticon/medal.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="badge8" fitHeight="54.0" fitWidth="54.0" layoutX="457.0" layoutY="231.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../flaticon/medal.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="badge9" fitHeight="54.0" fitWidth="54.0" layoutX="289.0" layoutY="315.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../flaticon/medal.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="badge10" fitHeight="54.0" fitWidth="54.0" layoutX="345.0" layoutY="315.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../flaticon/medal.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="badge11" fitHeight="54.0" fitWidth="54.0" layoutX="401.0" layoutY="315.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../flaticon/medal.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="badge12" fitHeight="54.0" fitWidth="54.0" layoutX="457.0" layoutY="315.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../flaticon/medal.png" />
+         </image>
+      </ImageView>
+   </children>
+</AnchorPane>
